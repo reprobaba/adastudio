@@ -1,0 +1,14 @@
+.settings-group,.local-row{margin:14px 0;padding:16px 20px;background:rgba(104,205,192,.045);border:1px solid #24414b;border-radius:16px;overflow-wrap:anywhere;white-space:pre-wrap}
+.settings-group summary{font-weight:600;cursor:pointer;list-style:none;color:#e4f6f3}
+.settings-group summary::after{content:'＋';float:right;color:#61ecc3}
+.settings-group[open] summary::after{content:'−'}
+.settings-group[open] summary{margin-bottom:18px}
+#panel-body .level{display:grid;grid-template-columns:1fr auto;gap:8px}
+.level span{font-variant-numeric:tabular-nums;color:#70f5d3}
+#panel-body .level input{grid-column:1/-1;accent-color:#52eac2;width:100%;padding:0;cursor:pointer;height:22px}
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:18px}
+.local-row strong{display:block;margin-bottom:10px}
+#panel-body .example{font-size:.92em;margin:4px 8px 4px 0;color:#90f5df;text-align:left;padding:8px 12px;background:#103330;border:1px solid #215550;border-radius:10px;white-space:normal}
+#panel-body .example:hover,#panel-body .example:focus-visible{background:#205249}
+#panel-body .back-link{background:transparent;border:0;color:#8aeddb;padding-left:0}
+.guide-list h2{margin-top:24px}

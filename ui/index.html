@@ -1,0 +1,44 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Ada</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="share.css"><link rel="stylesheet" href="control.css"><link rel="stylesheet" href="features.css"></head>
+<body><div id="shell"><nav id="rail" aria-label="Gezinme"><button class="brand" data-page="home" aria-label="Ada ana ekran"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="mint" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#09bbac"/><stop offset=".55" stop-color="#65ffcc"/><stop offset="1" stop-color="#cbfff2"/></linearGradient></defs><path fill="url(#mint)" d="M2 33.5 15.4 6.9Q16.3 5 18.5 5h5.8L12.5 29.9q-2 3.6-10.5 3.6Z"/><path fill="#42eeb6" d="m21.9 9 13.4 20.8q1.7 3.3-2.3 3.3h-3.5q-2.2 0-3.5-2.3L17.8 17Z"/></svg></button>
+<div id="nav-items"></div><button class="avatar" data-page="profile" aria-label="Kullanıcı profili">A</button></nav>
+<main><header id="titlebar"><div class="wordmark">Ada</div><span id="model-tag"><i></i><span id="model-name">Yerel komutlar</span></span><div id="sys"><button id="mini" title="Mini mod" aria-label="Mini mod"><i data-icon="mini"></i><span>Mini mod</span></button><button data-window="min" title="Küçült" aria-label="Küçült"><i data-icon="minus"></i></button><button data-window="max" title="Pencere boyutu" aria-label="Pencere boyutu"><i data-icon="square"></i></button><button data-window="close" class="close" title="Kapat" aria-label="Kapat"><i data-icon="close"></i></button></div></header>
+<section id="home" class="page"><div id="stage"><div id="halo"></div><canvas id="sphere" aria-label="Etkileşimli üç boyutlu parçacık küresi"></canvas><div id="reflection"></div></div>
+<div id="dialogue"><div id="state"><span class="bars" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span><span id="state-label">Hazırım</span></div>
+<div id="utterance" aria-live="polite">Seni dinlemeye hazırım.</div><div id="decisions" hidden><button id="deny">Vazgeç</button><button id="allow" class="primary">Onayla</button></div><button id="retry" hidden>Tekrar dene</button></div>
+<div id="dock"><form id="composer"><button type="button" id="attach" title="Metin dosyası ekle" aria-label="Metin dosyası ekle"><i data-icon="plus"></i></button><input id="entry" maxlength="5000" placeholder="Bir komut yaz..." autocomplete="off" aria-label="Bir komut yaz"><button id="send" type="submit" aria-label="Gönder" title="Gönder" hidden><i data-icon="send"></i></button><button type="button" id="mic" class="round" title="Dinlemeyi başlat" aria-label="Dinlemeyi başlat"><i data-icon="mic"></i></button></form>
+<div id="tools"><button id="share" aria-haspopup="dialog" aria-controls="share-picker" aria-expanded="false"><i data-icon="screen"></i><span>Ekran paylaşımı kapalı</span><i data-icon="chevron"></i><i data-icon="stop"></i></button><span class="dot">·</span><button id="demo-open"><i data-icon="spark"></i>Animasyon demosu</button></div></div></section>
+<section id="panel" class="page" hidden><div class="sheet"><h1 id="panel-title"></h1><div id="panel-body"></div></div></section></main></div>
+<div id="mini-caption" hidden></div><div id="demo" class="popup" hidden><div class="popup-head"><strong>Animasyon demosu</strong><button id="demo-close" aria-label="Demoyu kapat"><i data-icon="close"></i></button></div><p>Bir durum seç veya sekizini sırayla izle.</p><div id="demo-modes"></div><button class="primary" id="sequence">Tümünü oynat</button></div>
+<div id="quick" class="popup" hidden><button data-quick="home">Ana ekrana dön</button><button data-quick="mic">Mikrofonu aç / kapat</button><button data-quick="pin">Üstte kalmayı değiştir</button><button data-quick="stop">Acil durdur</button></div>
+<section id="share-picker" popover="manual" role="dialog" aria-labelledby="share-title">
+  <div class="share-heading">
+    <h2 id="share-title">Ekran paylaşımı</h2>
+    <button id="share-refresh" title="Listeyi yenile" aria-label="Listeyi yenile"></button>
+    <button id="share-close" title="Kapat" aria-label="Kapat"></button>
+  </div>
+  <div class="share-tabs" role="group" aria-label="Kaynak türü">
+    <button id="screens" aria-pressed="true"><i data-icon="screen"></i>Ekranlar</button>
+    <button id="windows" aria-pressed="false"><i data-icon="windows"></i>Pencereler</button>
+  </div>
+  <label class="share-search" hidden><i data-icon="search"></i><input id="share-filter" placeholder="Pencere ara" autocomplete="off" aria-label="Pencere ara" type="search"></label>
+  <div id="share-list" role="group" aria-label="Paylaşılabilir kaynaklar"></div>
+  <div id="share-info" role="status"><i data-icon="shield"></i><span></span></div>
+  <div class="share-actions">
+    <button id="share-cancel">Vazgeç</button>
+    <button id="share-start" disabled><i data-icon="cast"></i>Paylaş</button>
+  </div>
+</section>
+<dialog id="mic-permission" aria-labelledby="permission-title" aria-describedby="permission-detail">
+ <div class="permission-top">
+  <i data-icon="mic"></i><span id="permission-mode"></span>
+  <button id="permission-close" aria-label="Kapat"><i data-icon="close"></i></button>
+ </div>
+ <h2 id="permission-title">Mikrofon açılsın mı?</h2>
+ <p id="permission-detail"></p>
+ <label class="remember-choice"><input id="permission-save" type="checkbox" checked>Bu izni hatırla</label>
+ <div class="permission-actions">
+  <button id="permission-deny" autofocus>Vazgeç</button>
+  <button id="permission-allow">Mikrofonu aç</button>
+ </div>
+</dialog>
+<script src="orb.js"></script><script src="audio.js"></script><script src="window.js"></script><script src="control.js"></script><script src="features.js"></script><script src="ui.js"></script><script src="share.js"></script></body></html>
